@@ -6,7 +6,7 @@ mountpoint = '/run/media/panso' # Rememeber to change to /media/campi when done 
 mounts = listdir(mountpoint) 
 if mounts:
     abc_mounts = sorted(mounts)
-    usb_dir = f'{mountpoint}/{abc_mounts[0]}/CamPi3D'
+    usb_dir = f'{mountpoint}/{abc_mounts[0]}/CamPi'
 
     # Creating the folders needed
     imgs_dir = f'{usb_dir}/Images' # Directory where the original images where taken
@@ -31,7 +31,7 @@ if mounts:
         print('README.txt already exists')
     else: 
         with open(f'{usb_dir}/README.txt', 'w') as f: # Creating the README.txt file
-            f.write("This folder is used by CamPi3D, a Raspberry Pi camera project that saves photos and generates GIFs here. Please don't modify, rename, or add files in the Images or GIFs folders, since GIF numbering depends on what's already in the GIFs folder and unexpected files can cause names to overlap or GIFs to overwrite each other. You're welcome to copy or delete the files, just don't edit or add to them directly.")
+            f.write("This folder is used by CamPi, a Raspberry Pi camera project that saves photos and generates GIFs here. Please don't modify, rename, or add files in the Images or GIFs folders, since GIF numbering depends on what's already in the GIFs folder and unexpected files can cause names to overlap or GIFs to overwrite each other. You're welcome to copy or delete the files, just don't edit or add to them directly.")
             print('Created README.txt')
 
     # Managing the files
